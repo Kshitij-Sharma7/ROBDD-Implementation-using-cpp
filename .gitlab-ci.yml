@@ -1,0 +1,18 @@
+stages:
+  - test
+
+test:
+  stage: test
+  image: gcc:latest
+  before_script:
+    - apt-get update -qq && apt-get install -y --no-install-recommends cmake ninja-build git libboost-all-dev
+    - rm -rf /var/lib/apt/lists/*
+  script:
+    - rm -rf build
+    - cmake -B build -S . -G Ninja -DCMAKE_BUILD_TYPE=Debug
+    - cmake --build build --parallel $(nproc)
+    - ctest --test-dir build --output-on-failure
+  artifacts:
+    reports:
+      junit: build/Testing/*/Test.xml
+    expire_in: 1 week

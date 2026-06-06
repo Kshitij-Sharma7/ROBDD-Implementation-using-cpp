@@ -1,0 +1,38 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
+final_test
+quick_test
+standalone_viz_test
+test_step1
+test_step2
+n1
+
+# Visualization outputs
+*.dot
+*.png
+*.jpg
+*.svg
+
+# Benchmark results (generated at runtime)
+results_*/
+results/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Part 2 folder
+Part_2/

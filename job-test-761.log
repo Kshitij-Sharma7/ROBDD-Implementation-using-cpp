@@ -1,0 +1,180 @@
+[0KRunning with gitlab-runner 18.5.0 (bda84871)[0;m
+[0K  on VDSProject IjUM3UmA-, system ID: s_ed63bb9e5722[0;m
+section_start:1767116232:prepare_executor[0K[0K[36;1mPreparing the "docker" executor[0;m[0;m
+[0KUsing Docker executor with image gcc:latest ...[0;m
+[0KUsing effective pull policy of [always] for container gcc:latest[0;m
+[0KPulling docker image gcc:latest ...[0;m
+[0KUsing docker image sha256:353b721fe59c15354538c45f4278fd7cfacd32447f7ee4a8c1a1a3284a4f0ced for gcc:latest with digest gcc@sha256:1c68ef4ba3730c7e70c343212cd322af0e806e7e8c5c713facf4d5f719e155a3 ...[0;m
+section_end:1767116293:prepare_executor[0Ksection_start:1767116293:prepare_script[0K[0K[36;1mPreparing environment[0;m[0;m
+[0KUsing effective pull policy of [always] for container sha256:2e1e6e290005eeb08e87c3e49012887510cc8c0b6ae1ec222173f1982ded1371[0;m
+Running on runner-ijum3uma--project-88-concurrent-0 via chianti...
+section_end:1767116296:prepare_script[0Ksection_start:1767116296:get_sources[0K[0K[36;1mGetting source from Git repository[0;m[0;m
+[32;1mGitaly correlation ID: 01KDR5BNPY1ADCBMXKCQ9JTACK[0;m
+[32;1mFetching changes with git depth set to 20...[0;m
+Reinitialized existing Git repository in /builds/extern/vdscp/vdscp2526/vdscp13/.git/
+[32;1mCreated fresh repository.[0;m
+[32;1mChecking out f9d5185b as detached HEAD (ref is master)...[0;m
+Removing build/CMakeCache.txt
+Removing build/CMakeFiles/3.31.6/
+Removing build/CMakeFiles/CMakeConfigureLog.yaml
+Removing build/CMakeFiles/CMakeScratch/
+Removing build/CMakeFiles/pkgRedirects/
+Removing build/_deps/googletest-build/CMakeFiles/
+Removing build/_deps/googletest-build/googlemock/CMakeFiles/
+Removing build/_deps/googletest-build/googletest/CMakeFiles/Export/0c08b8e77dd885bfe55a19a9659d9fc1/
+Removing build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/
+Removing build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/
+Removing build/_deps/googletest-subbuild/CMakeFiles/3.31.6/
+Removing build/_deps/googletest-subbuild/CMakeFiles/CMakeConfigureLog.yaml
+Removing build/_deps/googletest-subbuild/CMakeFiles/pkgRedirects/
+Removing build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch-info.txt
+Removing build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update-info.txt
+Removing build/_deps/googletest-subbuild/googletest-populate-prefix/tmp/googletest-populate-mkdirs.cmake
+Removing build/bin/
+Removing build/lib/
+Removing build/src/CMakeFiles/
+Removing build/src/libmanager.a
+Removing build/src/test/CMakeFiles/
+
+[32;1mSkipping Git submodules setup[0;m
+section_end:1767116298:get_sources[0Ksection_start:1767116298:step_script[0K[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+[0KUsing effective pull policy of [always] for container gcc:latest[0;m
+[0KUsing docker image sha256:353b721fe59c15354538c45f4278fd7cfacd32447f7ee4a8c1a1a3284a4f0ced for gcc:latest with digest gcc@sha256:1c68ef4ba3730c7e70c343212cd322af0e806e7e8c5c713facf4d5f719e155a3 ...[0;m
+[32;1m$ apt-get update -qq && apt-get install -y cmake ninja-build git[0;m
+Reading package lists...
+Building dependency tree...
+Reading state information...
+git is already the newest version (1:2.47.3-0+deb13u1).
+The following additional packages will be installed:
+  cmake-data libjsoncpp26 librhash1 libuv1t64
+Suggested packages:
+  cmake-doc cmake-format elpa-cmake-mode
+The following NEW packages will be installed:
+  cmake cmake-data libjsoncpp26 librhash1 libuv1t64 ninja-build
+0 upgraded, 6 newly installed, 0 to remove and 0 not upgraded.
+Need to get 14.7 MB of archives.
+After this operation, 55.4 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 cmake-data all 3.31.6-2 [2268 kB]
+Get:2 http://deb.debian.org/debian trixie/main amd64 libjsoncpp26 amd64 1.9.6-3 [81.7 kB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 librhash1 amd64 1.4.5-1 [132 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 libuv1t64 amd64 1.50.0-2 [154 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 cmake amd64 3.31.6-2 [12.0 MB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 ninja-build amd64 1.12.1-1 [142 kB]
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+debconf: unable to initialize frontend: Teletype
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Noninteractive
+Fetched 14.7 MB in 2s (8789 kB/s)
+Selecting previously unselected package cmake-data.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 26245 files and directories currently installed.)
+Preparing to unpack .../0-cmake-data_3.31.6-2_all.deb ...
+Unpacking cmake-data (3.31.6-2) ...
+Selecting previously unselected package libjsoncpp26:amd64.
+Preparing to unpack .../1-libjsoncpp26_1.9.6-3_amd64.deb ...
+Unpacking libjsoncpp26:amd64 (1.9.6-3) ...
+Selecting previously unselected package librhash1:amd64.
+Preparing to unpack .../2-librhash1_1.4.5-1_amd64.deb ...
+Unpacking librhash1:amd64 (1.4.5-1) ...
+Selecting previously unselected package libuv1t64:amd64.
+Preparing to unpack .../3-libuv1t64_1.50.0-2_amd64.deb ...
+Unpacking libuv1t64:amd64 (1.50.0-2) ...
+Selecting previously unselected package cmake.
+Preparing to unpack .../4-cmake_3.31.6-2_amd64.deb ...
+Unpacking cmake (3.31.6-2) ...
+Selecting previously unselected package ninja-build.
+Preparing to unpack .../5-ninja-build_1.12.1-1_amd64.deb ...
+Unpacking ninja-build (1.12.1-1) ...
+Setting up libuv1t64:amd64 (1.50.0-2) ...
+Setting up ninja-build (1.12.1-1) ...
+Setting up libjsoncpp26:amd64 (1.9.6-3) ...
+Setting up cmake-data (3.31.6-2) ...
+Setting up librhash1:amd64 (1.4.5-1) ...
+Setting up cmake (3.31.6-2) ...
+Processing triggers for libc-bin (2.41-12) ...
+[32;1m$ rm -rf build[0;m
+[32;1m$ cmake -B build -S . -G Ninja -DCMAKE_BUILD_TYPE=Debug[0;m
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/local/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at build/_deps/googletest-src/CMakeLists.txt:4 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/local/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+CMake Deprecation Warning at build/_deps/googletest-src/googlemock/CMakeLists.txt:39 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Deprecation Warning at build/_deps/googletest-src/googletest/CMakeLists.txt:49 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Found Python: /usr/bin/python3 (found version "3.13.5") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (4.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /builds/extern/vdscp/vdscp2526/vdscp13/build
+[32;1m$ cmake --build build --parallel $(nproc)[0;m
+[1/24] Building CXX object src/bench/CMakeFiles/Benchmark.dir/BenchParser.cpp.o
+FAILED: src/bench/CMakeFiles/Benchmark.dir/BenchParser.cpp.o 
+/usr/local/bin/c++   -g -std=gnu++17 -MD -MT src/bench/CMakeFiles/Benchmark.dir/BenchParser.cpp.o -MF src/bench/CMakeFiles/Benchmark.dir/BenchParser.cpp.o.d -o src/bench/CMakeFiles/Benchmark.dir/BenchParser.cpp.o -c /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/BenchParser.cpp
+In file included from /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/BenchParser.hpp:8,
+                 from /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/BenchParser.cpp:6:
+/builds/extern/vdscp/vdscp2526/vdscp13/src/bench/skip_parser.hpp:5:10: fatal error: boost/spirit/include/qi.hpp: No such file or directory
+    5 | #include <boost/spirit/include/qi.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[2/24] Building CXX object src/bench/CMakeFiles/Benchmark.dir/CircuitToBDD.cpp.o
+FAILED: src/bench/CMakeFiles/Benchmark.dir/CircuitToBDD.cpp.o 
+/usr/local/bin/c++   -g -std=gnu++17 -MD -MT src/bench/CMakeFiles/Benchmark.dir/CircuitToBDD.cpp.o -MF src/bench/CMakeFiles/Benchmark.dir/CircuitToBDD.cpp.o.d -o src/bench/CMakeFiles/Benchmark.dir/CircuitToBDD.cpp.o -c /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/CircuitToBDD.cpp
+In file included from /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/BenchParser.hpp:8,
+                 from /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/CircuitToBDD.hpp:8,
+                 from /builds/extern/vdscp/vdscp2526/vdscp13/src/bench/CircuitToBDD.cpp:6:
+/builds/extern/vdscp/vdscp2526/vdscp13/src/bench/skip_parser.hpp:5:10: fatal error: boost/spirit/include/qi.hpp: No such file or directory
+    5 | #include <boost/spirit/include/qi.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[3/24] Building CXX object src/bench/CMakeFiles/Benchmark.dir/BenchmarkLib.cpp.o
+[4/24] Building CXX object src/CMakeFiles/manager.dir/Manager.cpp.o
+[5/24] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[6/24] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[7/24] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[8/24] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+ninja: build stopped: subcommand failed.
+section_end:1767116316:step_script[0Ksection_start:1767116316:upload_artifacts_on_failure[0K[0K[36;1mUploading artifacts for failed job[0;m[0;m
+[32;1mUploading artifacts...[0;m
+[0;33mWARNING: build/Testing/*/Test.xml: no matching files. Ensure that the artifact path is relative to the working directory (/builds/extern/vdscp/vdscp2526/vdscp13)[0;m 
+[31;1mERROR: No files to upload                         [0;m 
+section_end:1767116316:upload_artifacts_on_failure[0Ksection_start:1767116316:cleanup_file_variables[0K[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+section_end:1767116317:cleanup_file_variables[0K[31;1mERROR: Job failed: exit code 1
+[0;m
